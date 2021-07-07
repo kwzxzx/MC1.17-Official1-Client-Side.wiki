@@ -12,8 +12,8 @@ https://www.curseforge.com/minecraft/mc-mods?filter-game-version=1738749986%3A73
 有了无限，不用带箭。  
 2、optifabric-1.11.9+preview_OptiFine_1.17_HD_U_G9_pre25  
 作用：  
-**i. optifabric-1.11.9能让Fabric1.17客户端与Optifine1.17光影材质游戏优化模组兼容  **
-**ii. preview_OptiFine_1.17_HD_U_G9_pre25为最新Optifine版本mod  **
+**i. optifabric-1.11.9能让Fabric1.17客户端与Optifine1.17光影材质游戏优化模组兼容**  
+**ii. preview_OptiFine_1.17_HD_U_G9_pre25为最新Optifine版本mod**  
 目前服务器是在IRIS光影模组+Sodium+Lithium优化模组的环境下运行的，用以为新生不久的1.17保驾护航。最初选择采用这个环境是因为optifine与fabric客户端不兼容，故使用同样新生不久的IRIS模组环境。但其实从目前来看，还是有众多mod、材质包、光影都需要在老牌光影+优化模组optifine的环境下才能使用或发挥最大的效果。  
 **故为了以后能支持更多的mod、光影和材质包，为大家提供更好的体验，将IRIS（内置sodium）+lithium环境该换为Optifine。为以后添加更多内容做布局。 
 **使用方法：去出客户端mod文件夹内“iris-mc1.17-1.1.0”以及“lithium-fabric-mc1.17-0.7.2”两个模组，放入“preview_OptiFine_1.17_HD_U_G9_pre25”、“optifabric-1.11.9”两个模组“。正常打开游戏即可。**  
