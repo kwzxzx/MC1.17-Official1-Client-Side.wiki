@@ -123,7 +123,7 @@ https://www.curseforge.com/minecraft/mc-mods/dragonloot
 ### glassential-fabric-1.17-1.2.0
 增加了一些玻璃种类，里面的发光玻璃不错。  
 ### lifts-1.1.2-BETA+1.17（可选MOD）
-https://www.curseforge.com/minecraft/mc-mods/lifts主要是看了宣传视频感觉挺现代的，就下载了一个，不过感觉不太适合生存模式用，适合创造模式多一点。建议先用创造模式弄懂，再用生存模式试试吧，可以先看下主页的视频，觉得感兴趣就用吧。  
+主要是看了宣传视频感觉挺现代的，就下载了一个，不过感觉不太适合生存模式用，适合创造模式多一点。建议先用创造模式弄懂，再用生存模式试试吧，可以先看下主页的视频，觉得感兴趣就用吧。宣传视频网址：https://www.curseforge.com/minecraft/mc-mods/lifts  
 ### luminous-wool-1.0.1（可选MOD）
 荧光羊毛，夜晚才发亮。会受光影和材质包影响。  
 ### EmeraldTools-Fabric-1.17.1-1.2.19（可选MOD）
