@@ -5,21 +5,17 @@ MOD安装：下载mod文件-打开客户端.minecraft文件夹-放入mods文件�
 https://www.curseforge.com/minecraft/mc-mods?filter-game-version=1738749986%3A73242&filter-sort=4  
 *以下MOD均在FABRIC1.17客户端亲测有效，无任何冲突，请放心使用。  
 
-## 新增MOD：  
-2021年7月8日-2021年7月9日：
-本次更新MOD53个，其中包含43个新增MOD、10个可选MOD，内容较多，希望大家能仔细在WIKI阅读一下更新内容后，实际装一下，挑出自己比较喜欢觉得可以有的，我会装到服务器上。另外，除了需要两为玩家以上才能测试的mod外，mod都以经过测试，互相兼容且能稳定运行。如游玩过程中遇到任何问题，请及时反映，谢谢。希望大家周末玩的开心。
-新增MOD主要针对：游戏机制、以及游戏内容两个方面，另加交互界面、管理方面MOD内容。
-新增：
-管理MOD：
-spark-fabric
-可以监视TPS，还有其他功能请参考其口令手册：
-https://spark.lucko.me/docs/Command-Usage
+## 2021年7月8日-2021年7月9日新增MOD：  
+## 管理MOD：  
+spark-fabric  
+可以监视TPS，还有其他功能请参考其口令手册：  
+https://spark.lucko.me/docs/Command-Usage  
 
-界面交互优化MOD：
-dark-loading-screen-1.6.5（可选MOD）
-把加载页面改成黑底白字。
-BetterSodiumVideoSettingsButton-2.0.0
-将钠模组的视频设置改成游戏原版视频设置，更加方便直观一些。
+## 界面交互优化MOD：
+dark-loading-screen-1.6.5（可选MOD）  
+把加载页面改成黑底白字。  
+BetterSodiumVideoSettingsButton-2.0.0  
+将钠模组的视频设置改成游戏原版视频设置，更加方便直观一些。  
 
 游戏机制MOD：
 trinkets-3.0.0
