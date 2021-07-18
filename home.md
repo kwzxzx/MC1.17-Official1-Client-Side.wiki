@@ -101,13 +101,21 @@ MOD使用方法：
 使用方法与“皮肤”完全一致，进入皮肤库，搜索栏选“披风”，就可以选择自己喜欢的披风了。同样支持线上和本地。本地的话，放到“.minecraft/CustomSkinLoader/LocalSkin/capes”
 鞘（qiao四声）翅
 使用方法与“皮肤”完全一致，不过littleskin和blessingskin上都没搜到“鞘翅”。故估计目前只支持本地，放入“.minecraft/CustomSkinLoader/LocalSkin/elytras/”
-### backslot-1.1.13+backslotaddon-1.0.4
+### BowInfinityFix-1.17.x-fabric-rv10  
+有了无限，不用带箭。  
+### trinkets-3.0.0（可选MOD）  
+加入了一个小饰品系统，将鼠标指针悬浮在胸甲图案上就能看到，为后面的鞘翅等等配饰做铺垫。  
+### elytratrinket-fabric-2.0.1-1.17（可选MOD）  
+加入了鞘翅格子，鞘翅无法制作但是可以修复，要在末地找。从高处跳下再按空格展开双翼开始滑翔，对，是滑翔，不是飞翔。使用烟花可以给滑翔加速。“一飞冲天啊我！”  
+### trinketshulkerboxes-fabric-2.0.0-1.17（可选MOD）  
+潜影盒配件，可以放到trinket模组提供的背包格子里，可以让你把潜影盒像背包一样背在背上，按B键可以直接打开，很方便。  
+### backslot-1.1.13+backslotaddon-1.0.4  
 在装备栏添加武器格，剑可以收至腰间或背上，弓可以收至背上。按G拿背上的，Shift+G拿腰上的。腰上可以放剑、工具、打火石、剪刀；背上可以放剑、工具、三叉戟、鱼竿。拔剑有音效，更真实。”Like Kirito.”They said.  
-### dualwielding-1.0.6
+### dualwielding-1.0.6  
 让你可以二刀流，鼠标左右键使用。星爆气流斩！！  
-### notenoughanimations-1.3.0+FirstPersonMod-2.0.2+TRansliterationLib-1.1.0
-让第一人称视角和第三人称视角的动作更加细致一些，让角色的手部动起来，比如吃东西，拿盾、骑马、划船等等。TRansliterationLib-1.1.0是其前置。  
-### itemscroller-fabric-1.17.1-0.15.0-dev.20210707.005506+malilib-fabric-1.17.1-0.10.0-dev.23
+### notenoughanimations-1.3.0+TRansliterationLib-1.1.0  
+让第三人称视角的动作更加细致一些，让角色的手部动起来，比如吃东西，拿盾、骑马、划船等等。TRansliterationLib-1.1.0是其前置。  
+### itemscroller-fabric-1.17.1-0.15.0-dev.20210707.005506+malilib-fabric-1.17.1-0.10.0-dev.23  
 添加滚轮以及其他鼠标操作以达到物品快速存取与合成的目的。malilib-fabric-1.17.1-0.10.0-dev.23为其前置。参考网站：  
 https://www.bilibili.com/video/BV1m7411F79T?from=search&seid=14355181207407045495  
 常用动作如下：  
@@ -115,7 +123,7 @@ https://www.bilibili.com/video/BV1m7411F79T?from=search&seid=1435518120740704549
 按Shift + 滚轮: 鼠标悬停在物品上按住Shift转动滚轮，移动一组物品。  
 按Shift + 鼠标右键点击：留下一个移动本组其余全部  
 按Shift +左键按下并按住并拖动：移动所有鼠标划过的物品。  
-按Shift +右键单按下按住并拖动：移动鼠标所选物品，并只留下一个在原位置。  
+按Shift +右键单按下按住并拖动：移动鼠标所选物品，并只留下一个在原位置。   
 按Ctrl +滚动：移动所有相同物品  
 按Ctrl+左键点击 移动一个物品  
 按Alt +点击：移动所有相同物品 （同Ctrl +滚动）  
@@ -123,35 +131,33 @@ https://www.bilibili.com/video/BV1m7411F79T?from=search&seid=1435518120740704549
 ALT + SHIFT +滚动：移动所有物品  
 ALT + SHIFT +点击：移动所有物品 （同上）  
 进入工作台界面 按住键盘A，点选要合成的项目，鼠标滚轮选择配方存储位置，按鼠标中间保存。ctrl+C执行快速合成[多配方快速合成需要滚轮切换]  
-### fabrishot-1.5.0
+### fabrishot-1.5.0  
 游戏内截屏功能，无论是窗口还是全屏，都可以按F9截屏，并会存储到”.minecraft-Screenshot“文件夹中。可以在模组设置中设置截图分辨率大小。全屏不用改窗口截屏，也不用怕截屏会有选项窗口挡住了。  
-### held-item-info-1.2.0
+### held-item-info-1.2.0  
 可以看到手上拿着的物品的信息，比如附了什么魔，药水是个什么效果等等。  
-### wthit-fabric-3.7.0
+### wthit-fabric-3.7.0  
 What the Hell Is That?“那特么是个啥”模组顾名思义就是告诉你眼前的那个东西到底特么是个啥。  
 （显示在界面上方，模组菜单可设置。）  
-### trade-1.2.0
+### trade-1.2.0  
 看着眼前的玩家，按V邀请对方交易。或者 /trade 'player_name' 口令来交易。  
-### gottaclimbfast-1.17-3.0-fabric
-爬梯速度快了（爬快点爬快点！）  
-### fabric-seasons-1.2.2-BETA+1.17
+### gottaclimbfast-1.17-3.0-fabric  
+爬梯速度快了（爬快点爬快点！）
+### fabric-seasons-1.2.2-BETA+1.17  
 加入四季、季节探测器、温室玻璃和季节日历。28天一个季节。季节变化特别漂亮，而且也给游戏内容带来更多变化，希望你们喜欢。  
-### DualRiders-1.17-1.0.5
+### DualRiders-1.17-1.0.5  
 允许两人骑马，右键上马。  
-### crawl-0.9.0
+### crawl-0.9.0  
 双击潜行按键可以匍匐。  
-### animal_feeding_trough-1.0.2
-加了一个饲料槽，里面可以放入饲料，牲口自己会去吃，然后自己生仔。 
-### EditSign-1.17-2.2.1
-蹲到标识牌前面，右击鼠标就能修改标识牌，不用拆下来改。  
-### NE-1.17-Fabric-1.2.0（可选MOD）
+### NE-1.17-Fabric-1.2.0  
 取消掉铁砧得”过于昂贵“限制，改为需要39级经验。另外，让无限和经验修补兼容，多重射击和穿透兼容。  
-### jumpoverfences-1.16-0.0.3（可选MOD）
+### jumpoverfences-1.16-0.0.3  
 可以使你跳过围栏，不过这或许是把双刃剑，所以这是个客户端模组，跳不跳得过你来选。  
-### IngameIME-fabric-1.17-pre5-1.6.4（可选MOD）  
+### IngameIME-fabric-1.17-pre5-1.6.4  
 游戏内输入法，窗口或全屏的时候都能看到输入法，方便一些，并且减少了被输入法卡住的风险。  
-### smoothboot-fabric-1.16.5-1.6.0（可选MOD）
+### smoothboot-fabric-1.16.5-1.6.0  
 不知道有没有人像我一样打开MC电脑会啸叫，打开的也比较缓慢。这个模组的原理就是通过减少MC打开时对CPU现成的占用来减轻这种现象，并且通过优化算法加快打开速度。实测差别不大，但是这种mod通常见仁见智，有需者欢迎尝试。  
+### EditSign-1.17-2.2.1  
+蹲到标识牌前面，右击鼠标就能修改标识牌，不用拆下来改。    
 
 
 ## 界面交互优化MOD：  
