@@ -61,6 +61,7 @@ Fabric最新1.17版工业mod，说实话我有点犹豫，工业mod我一直是�
 ### expandedstorage-7.0.0-alpha.33+1.17  
 增大箱子容量，一箱更比六箱强！（并不是）还可以打竖连成一个大号箱子，打破以前只能打横的桎梏！  
 ### InventorySorter-1.7.9-1.17  
+
 原版物品可以整理，mod物品也可以整理，还可以在模组设置里调整整理逻辑，很方便。  
 ### slight-gui-modifications-2.0.0+Cloth-Events-API-Fabric-1.17  
 如果你觉得原版的选项按钮不够让你满意，你可以来这里碰碰运气。进入“模组”，然后在slight-gui模组中进行设置。  
@@ -72,36 +73,36 @@ Fabric最新1.17版工业mod，说实话我有点犹豫，工业mod我一直是�
 3、“expandedstorage”MOD大箱子如果分成两个单独的小箱子摆放会有贴图错误。  
 4、拿箱子的时候左右手上都不能有可以使用或摆放的东西（比如火把），最好空手。  
 5、拿箱子的时候会有沉重buff。  
-### CustomSkinLoader_Fabric-14.13-SNAPSHOT-278
-1.17通用皮肤加载器，妈妈再也不用担心我长得像史蒂夫了。
-MOD使用方法：
-1、将mod放入”.minecraft”--”mods”文件夹，打开游戏，再关掉。这样游戏文件夹应该会生成一个叫“CustomSkinLoader”的文件夹。
-2、以下两个网站任选一个注册账号：https://mcskin.littleservice.cn/ ；https://skin.prin.studio/
-注：
-1、皮肤有三个部份：皮肤、披风、鞘翅，先说皮肤——
-2、皮肤安装方法有两种，线上和本地，但本地皮肤仅自己可见。
-3、参考网站https://www.mcbbs.net/thread-269807-1-1.html
-皮肤
-先说线上：
-3、登陆账号（通常使用邮箱），看右上角，进入用户中心，再看右上角“更改昵称”，将昵称更改成与你游戏里面的名字一样的名字。比如我叫“Lyushin”，就改成“Lyushin”，否则不加载皮肤。
-4、修改完昵称后，往左边一列看，点击进入“皮肤库”
-5、点击某一皮肤，在左下角选择“添加至衣柜”
-6、往上看，选择“我的衣柜”。
-7、你会看到一个在走动的史蒂夫，以及左边放着你刚选的皮肤，点击皮肤，然后看向史蒂夫，画框左下角，点“使用”。
-8、会问你给哪个角色使用，选择你想使用的角色。（比如我想让Lyushin用，就选Lyushin）
-9、上方弹出绿框，显示已经成功应用至角色。
-10、登录游戏，进入服务器，享受新皮肤。
-再说本地：
-接上面第4点，进入皮肤库后
-5、点击某一皮肤，在下方选择“下载”
-6、进入下载，通常为PNG文件
-7、在默认设置下，将此皮肤文件放于 ".minecraft/CustomSkinLoader/LocalSkin/skins/
-8、登录游戏，进入服务器，享受新皮肤。
-披风
-使用方法与“皮肤”完全一致，进入皮肤库，搜索栏选“披风”，就可以选择自己喜欢的披风了。同样支持线上和本地。本地的话，放到“.minecraft/CustomSkinLoader/LocalSkin/capes”
-鞘（qiao四声）翅
-使用方法与“皮肤”完全一致，不过littleskin和blessingskin上都没搜到“鞘翅”。故估计目前只支持本地，放入“.minecraft/CustomSkinLoader/LocalSkin/elytras/”
-### BowInfinityFix-1.17.x-fabric-rv10  
+### CustomSkinLoader_Fabric-14.13-SNAPSHOT-278  
+1.17通用皮肤加载器，妈妈再也不用担心我长得像史蒂夫了。  
+MOD使用方法：  
+1、将mod放入”.minecraft”--”mods”文件夹，打开游戏，再关掉。这样游戏文件夹应该会生成一个叫“CustomSkinLoader”的文件夹。  
+2、以下两个网站任选一个注册账号：https://mcskin.littleservice.cn/ ；https://skin.prin.studio/  
+注：  
+1、皮肤有三个部份：皮肤、披风、鞘翅，先说皮肤——  
+2、皮肤安装方法有两种，线上和本地，但本地皮肤仅自己可见。  
+3、参考网站https://www.mcbbs.net/thread-269807-1-1.html  
+皮肤  
+先说线上：  
+3、登陆账号（通常使用邮箱），看右上角，进入用户中心，再看右上角“更改昵称”，将昵称更改成与你游戏里面的名字一样的名字。比如我叫“Lyushin”，就改成“Lyushin”，否则不加载皮肤。    
+4、修改完昵称后，往左边一列看，点击进入“皮肤库”  
+5、点击某一皮肤，在左下角选择“添加至衣柜”  
+6、往上看，选择“我的衣柜”。  
+7、你会看到一个在走动的史蒂夫，以及左边放着你刚选的皮肤，点击皮肤，然后看向史蒂夫，画框左下角，点“使用”。  
+8、会问你给哪个角色使用，选择你想使用的角色。（比如我想让Lyushin用，就选Lyushin）  
+9、上方弹出绿框，显示已经成功应用至角色。  
+10、登录游戏，进入服务器，享受新皮肤。  
+再说本地：  
+接上面第4点，进入皮肤库后  
+5、点击某一皮肤，在下方选择“下载”  
+6、进入下载，通常为PNG文件  
+7、在默认设置下，将此皮肤文件放于 ".minecraft/CustomSkinLoader/LocalSkin/skins/  
+8、登录游戏，进入服务器，享受新皮肤。  
+披风  
+使用方法与“皮肤”完全一致，进入皮肤库，搜索栏选“披风”，就可以选择自己喜欢的披风了。同样支持线上和本地。本地的话，放到“.minecraft/CustomSkinLoader/LocalSkin/capes”  
+鞘（qiao四声）翅  
+使用方法与“皮肤”完全一致，不过littleskin和blessingskin上都没搜到“鞘翅”。故估计目前只支持本地，放 入“.minecraft/CustomSkinLoader/LocalSkin/elytras/”  
+### BowInfinityFix-1.17.x-fabric-rv10    
 有了无限，不用带箭。  
 ### trinkets-3.0.0（可选MOD）  
 加入了一个小饰品系统，将鼠标指针悬浮在胸甲图案上就能看到，为后面的鞘翅等等配饰做铺垫。  
